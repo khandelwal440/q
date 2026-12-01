@@ -44,6 +44,8 @@ main, .foot { position: relative; z-index: 2; }
 }
 .logo { font-family: var(--sans); font-weight: 600; font-size: 24px; letter-spacing: -.03em; }
 .logo span { color: var(--accent); }
+.logo img { display: block; height: 32px; width: auto; }
+.foot .logo img { height: 26px; }
 .nav .links { display: flex; gap: 36px; font-size: 14px; }
 .nav .links a { opacity: .75; transition: opacity .2s; }
 .nav .links a:hover { opacity: 1; }
@@ -125,25 +127,24 @@ h2 em { letter-spacing: -.02em; }
 /* work */
 .work { background: rgba(10,10,11,.9); }
 .work-head { display: flex; flex-direction: column; margin-bottom: 56px; }
-.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.work-head .lede { color: #c9c3bb; font-size: 19px; max-width: 46ch; margin-top: 28px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 .card { display: block; }
-.card:nth-child(even) { transform: translateY(80px); }
-.card .art { aspect-ratio: 4 / 3; border-radius: 6px; overflow: hidden; position: relative; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
-.card:hover .art { transform: scale(.98); }
-.art::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 30%, rgba(255,255,255,.18), transparent 50%); }
-.a1 { background: radial-gradient(circle at 30% 70%, #ff6a3d, transparent 55%), linear-gradient(135deg, #1d1b19, #3a2a22); }
-.a2 { background: conic-gradient(from 200deg at 60% 50%, #f3c6a6, #2b2420, #ff6a3d, #f3c6a6); }
-.a3 { background: repeating-linear-gradient(90deg, #171615 0 22px, #201e1c 22px 44px), radial-gradient(circle at 50% 50%, #ff6a3d, transparent 60%); background-blend-mode: screen; }
-.a4 { background: radial-gradient(ellipse at 50% 120%, #ff6a3d, transparent 60%), linear-gradient(180deg, #2a2522, #0f0e0d); }
-.card .meta { display: flex; justify-content: space-between; align-items: baseline; padding: 16px 2px; font-size: 20px; letter-spacing: -.02em; }
-.card .meta small { color: var(--muted); }
-.note { color: var(--muted); margin-top: 120px; }
+.card .art { aspect-ratio: 4 / 5; border-radius: 6px; overflow: hidden; position: relative; background: #151413; }
+.card .art img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.02); transition: transform .8s cubic-bezier(.2,.7,.2,1), filter .6s; filter: saturate(.9); }
+.card:hover .art img { transform: scale(1.08); filter: saturate(1.1); }
+.card .art::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 0 1px var(--line); border-radius: 6px; pointer-events: none; }
+.card .meta { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 16px 2px; font-size: 20px; letter-spacing: -.02em; }
+.card .meta small { color: var(--muted); white-space: nowrap; }
+.card:hover .meta span { color: var(--accent-2); }
 
 /* founder */
 .founder { background: rgba(10,10,11,.9); }
 .founder-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: clamp(32px, 6vw, 96px); align-items: center; }
-.portrait { aspect-ratio: 4 / 5; border-radius: 6px; border: 1px dashed var(--line); display: grid; place-items: center; color: var(--muted);
-  background: radial-gradient(circle at 50% 35%, rgba(243,198,166,.15), transparent 60%); }
+.portrait { aspect-ratio: 1; border-radius: 6px; overflow: hidden; }
+.portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.about { color: #c9c3bb; font-size: 18px; max-width: 52ch; margin-top: 28px; }
+.address { color: var(--muted); margin-top: 40px; }
 blockquote { font-family: var(--serif); font-size: clamp(28px, 3.4vw, 50px); line-height: 1.12; letter-spacing: -.01em; }
 .sig { color: var(--muted); margin-top: 32px; }
 
@@ -183,11 +184,12 @@ blockquote { font-family: var(--serif); font-size: clamp(28px, 3.4vw, 50px); lin
   .services li small { text-align: left; }
   .steps { grid-template-columns: 1fr 1fr; }
   .steps h3 { margin-top: 24px; font-size: 26px; }
-  .cards { grid-template-columns: 1fr; }
-  .card:nth-child(even) { transform: none; }
-  .note { margin-top: 40px; }
+  .cards { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .card .meta { flex-direction: column; gap: 2px; font-size: 16px; padding: 10px 2px; }
+  .work-head .lede, .about { font-size: 17px; }
   .founder-grid { grid-template-columns: 1fr; }
-  .portrait { max-width: 260px; }
+  .portrait { max-width: 320px; }
+  .logo img { height: 26px; }
   .foot { padding: 24px 16px 64px; }
 }
 @media (max-width: 480px) { .steps { grid-template-columns: 1fr; } }
