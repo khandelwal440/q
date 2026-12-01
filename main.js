@@ -179,8 +179,9 @@ function measure() {
   camera.aspect = w / h; camera.updateProjectionMatrix();
   uniforms.uViewH.value = h * pr;
   const halfW = Math.tan(THREE.MathUtils.degToRad(22.5)) * 9 * camera.aspect;
-  keys = [...document.querySelectorAll('[data-shape]')].map(el => ({
-    y: el.offsetTop + el.offsetHeight / 2 - h / 2,
+  keys = [...document.querySelectorAll('section[data-shape]')].map(el => ({
+    // page-absolute centre (works inside GSAP pin spacers)
+    y: el.getBoundingClientRect().top + scrollY + el.offsetHeight / 2 - h / 2,
     shape: +el.dataset.shape,
     x: isMobile ? 0 : +el.dataset.x * halfW * 0.42,
     id: el.id,
@@ -205,12 +206,9 @@ function sample(y) {
 const mouse = { x: 0, y: 0, sx: 0, sy: 0 };
 addEventListener('pointermove', e => { mouse.x = e.clientX / innerWidth - 0.5; mouse.y = e.clientY / innerHeight - 0.5; });
 addEventListener('resize', measure);
+addEventListener('q:layout', measure);   // fired by motion.js after ScrollTrigger pins refresh
 
 const dots = document.querySelectorAll('.progress span');
-dots.forEach(d => d.addEventListener('click', () => document.getElementById(d.dataset.go).scrollIntoView({ behavior: 'smooth' })));
-
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.15 });
-document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
 // ---------- loop ----------
 const clock = new THREE.Clock();
