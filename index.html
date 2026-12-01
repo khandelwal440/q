@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quello — Strategy. Story. Scale.</title>
+<meta name="description" content="Quello is a strategy-led brand and marketing studio. We find the plan, tell the story, and build the engine that scales it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+} }
+</script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#top" class="logo" aria-label="Quello home">quello<span>_</span></a>
+  <nav class="links">
+    <a href="#strategy">Strategy</a>
+    <a href="#story">Story</a>
+    <a href="#scale">Scale</a>
+    <a href="#work">Work</a>
+  </nav>
+  <a href="#contact" class="btn btn-sm">Let's talk</a>
+</header>
+
+<div class="progress" aria-hidden="true">
+  <span data-go="strategy">S</span><span data-go="story">S</span><span data-go="scale">S</span>
+  <i></i>
+</div>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top" data-shape="0" data-x="0">
+    <p class="eyebrow mono reveal">Brand &amp; marketing studio_</p>
+    <h1 class="hero-title">
+      <span class="line reveal"><span>Strategy.</span></span>
+      <span class="line reveal"><em>Story.</em></span>
+      <span class="line reveal"><span>Scale.</span></span>
+    </h1>
+    <div class="hero-foot reveal">
+      <p>We find the plan, tell the story, and build the engine that grows it — faster, with AI in the loop and people in charge.</p>
+      <a href="#manifesto" class="scroll-cue mono">Scroll to explore <b>↓</b></a>
+    </div>
+  </section>
+
+  <!-- MANIFESTO -->
+  <section class="manifesto" id="manifesto" data-shape="0" data-x="0">
+    <p class="big reveal">Most brands don't have a creative problem. They have a <em>clarity</em> problem. We fix that first — then make it impossible to ignore.</p>
+  </section>
+
+  <!-- STRATEGY -->
+  <section class="pillar" id="strategy" data-shape="1" data-x="1">
+    <div class="pillar-inner">
+      <p class="mono num reveal">01 — STRATEGY_</p>
+      <h2 class="reveal">Find the one thing <em>worth saying.</em></h2>
+      <p class="lede reveal">Before a single pixel, we get the thinking right. Market, audience, competition, numbers — distilled into a plan your whole team can repeat in one breath.</p>
+      <ul class="services reveal">
+        <li><span>Business strategy</span><small>Where to play, how to win</small></li>
+        <li><span>Marketing strategy</span><small>Channels, budgets, priorities</small></li>
+        <li><span>Digital strategy</span><small>Web, data and tools that compound</small></li>
+        <li><span>Consulting &amp; workshops</span><small>One-to-one and team sessions</small></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="pillar right" id="story" data-shape="2" data-x="-1">
+    <div class="pillar-inner">
+      <p class="mono num reveal">02 — STORY_</p>
+      <h2 class="reveal">Turn it into something <em>people feel.</em></h2>
+      <p class="lede reveal">Strategy only works when it's felt. We shape identity, voice and visuals into a story that is consistent everywhere — from the pack on the shelf to the post in the feed.</p>
+      <ul class="services reveal">
+        <li><span>Brand identity &amp; positioning</span><small>Name, logo, voice, system</small></li>
+        <li><span>Brand guidelines</span><small>So everyone gets it right</small></li>
+        <li><span>Design &amp; packaging</span><small>Graphic, print, pack</small></li>
+        <li><span>Web &amp; photography</span><small>Sites and imagery that sell</small></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SCALE -->
+  <section class="pillar" id="scale" data-shape="3" data-x="1">
+    <div class="pillar-inner">
+      <p class="mono num reveal">03 — SCALE_</p>
+      <h2 class="reveal">Build the engine that <em>keeps it growing.</em></h2>
+      <p class="lede reveal">Then we put fuel behind it. Always-on content, search and paid media, run with AI-assisted speed and measured every week — so growth is a system, not a lucky month.</p>
+      <ul class="services reveal">
+        <li><span>SEO</span><small>Get found, stay found</small></li>
+        <li><span>Social &amp; content</span><small>A steady, on-brand voice</small></li>
+        <li><span>Paid media</span><small>Spend that earns its keep</small></li>
+        <li><span>Reporting &amp; optimisation</span><small>Weekly, honest, actionable</small></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process" data-shape="3" data-x="0">
+    <p class="mono num reveal">HOW WE WORK_</p>
+    <h2 class="reveal">Faster ideation. Faster execution. <em>Faster results.</em></h2>
+    <ol class="steps">
+      <li class="reveal"><b class="mono">01</b><h3>Listen</h3><p>Deep-dive into your business, customers and numbers.</p></li>
+      <li class="reveal"><b class="mono">02</b><h3>Decide</h3><p>One clear strategy, signed off before we make anything.</p></li>
+      <li class="reveal"><b class="mono">03</b><h3>Make</h3><p>Brand, content and campaigns — AI-accelerated, human-crafted.</p></li>
+      <li class="reveal"><b class="mono">04</b><h3>Grow</h3><p>Launch, measure, improve. Every week, not every quarter.</p></li>
+    </ol>
+  </section>
+
+  <!-- WORK -->
+  <section class="work" id="work" data-shape="3" data-x="0">
+    <div class="work-head">
+      <p class="mono num reveal">SELECTED WORK_</p>
+      <h2 class="reveal">Brands we've helped <em>grow up.</em></h2>
+    </div>
+    <div class="cards">
+      <a class="card reveal" href="#work"><div class="art a1"></div><div class="meta"><span>Project name</span><small class="mono">Strategy · Identity</small></div></a>
+      <a class="card reveal" href="#work"><div class="art a2"></div><div class="meta"><span>Project name</span><small class="mono">Packaging · Photography</small></div></a>
+      <a class="card reveal" href="#work"><div class="art a3"></div><div class="meta"><span>Project name</span><small class="mono">Web · SEO</small></div></a>
+      <a class="card reveal" href="#work"><div class="art a4"></div><div class="meta"><span>Project name</span><small class="mono">Social · Paid media</small></div></a>
+    </div>
+    <p class="note mono">Placeholder tiles — real case studies go here.</p>
+  </section>
+
+  <!-- FOUNDER -->
+  <section class="founder" id="founder" data-shape="4" data-x="0">
+    <div class="founder-grid">
+      <div class="portrait reveal" aria-label="Founder portrait placeholder"><span class="mono">Founder photo</span></div>
+      <div>
+        <p class="mono num reveal">FROM THE FOUNDER_</p>
+        <blockquote class="reveal">“I've spent years inside some of the most loved brands in the business. The ones that win aren't the loudest — they're the clearest. Quello exists to give every brand that clarity, and the muscle to scale it.”</blockquote>
+        <p class="sig mono reveal">— Founder name, Quello</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact" data-shape="4" data-x="0">
+    <p class="mono num reveal">LET'S GET STARTED_</p>
+    <h2 class="cta reveal">Got a brand that should be <em>bigger</em> than it is?</h2>
+    <div class="cta-row reveal">
+      <a class="btn" href="mailto:hello@quello.co">hello@quello.co <b>→</b></a>
+      <a class="btn ghost" href="#top">Book a 30-min call</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="logo">quello<span>_</span></span>
+  <span class="mono">Strategy | Story | Scale</span>
+  <span class="mono">© 2026 Quello Marketing Solutions</span>
+</footer>
+
+<div class="sample-tag mono">Sample v1 · placeholder logo &amp; copy</div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
